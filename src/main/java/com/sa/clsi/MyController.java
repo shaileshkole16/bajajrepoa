@@ -5,6 +5,7 @@ import java.util.List;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
 
 public class MyController {
 
@@ -29,7 +30,11 @@ public class MyController {
 	}
 	
 	
-	
+	@PutMapping("third")
+	public String retstrb() {
+		
+		return "this is a put methiod";
+	}
 	
 	
 	
